@@ -1,0 +1,9 @@
+[package]
+name = "blue-rust"
+version = "0.1.0"
+authors = ["Maltus Vandrel <matgoben@gmail.com>","Henrique Ribeiro da Silva <devpablohenrique@gmail.com>"]
+edition = "2024"
+
+[dependencies]
+rand = "0.9.0"
+nannou = "0.17"
